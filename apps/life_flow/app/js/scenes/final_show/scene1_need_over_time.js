@@ -47,7 +47,7 @@ const TIERS = [
     title:
       "The organ transplant system has grown\u00a0to\u00a0nearly\u00a050,000\u00a0in\u00a02025",
     titleSingleLine: true,
-    subtitle: "2021 had a noticeable decrease, while accelerating rapidly after.",
+    subtitle: "2020 had a noticeable decrease, while accelerating rapidly after.",
     callouts: [
       {
         id: "all-2020-dip",
